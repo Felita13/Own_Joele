@@ -63,7 +63,7 @@ const jewelryData = [
         category: "bracelet/bangle",
         price: "Rp 99.000,00",
         images: [
-            "OWNJOELE Images/Lumi Tennis Bracelet/ThumbNail.webp",      
+            "OWNJOELE Images/Lumi Tennis Bracelet/Thumbnail.webp",      
             "OWNJOELE Images/Lumi Tennis Bracelet/OnCoaster.webp",      
             "OWNJOELE Images/Lumi Tennis Bracelet/HandModel1.webp",     
             "OWNJOELE Images/Lumi Tennis Bracelet/GoldHandModel2.webp", 
