@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OWN JOELE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="brand">
+                <img src="LogoJoele1.webp" alt="">
+            </div>
+            <div class="controls">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search jewellery...">
+                </div>
+                <div class="filter-box">
+                    <button class="filter-btn active" data-filter="all">All Items</button>
+                    <button class="filter-btn" data-filter="necklace">Necklaces</button>
+                    <button class="filter-btn" data-filter="bracelet/bangle">Bracelets & Bangles</button>
+                    <button class="filter-btn" data-filter="earrings">Earrings</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="catalogGrid" class="catalog-grid">
+            <!-- Catalog items will be injected here by JS -->
+        </div>
+    </main>
+
+    <!-- Modal for Image Slider -->
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <div class="modal-content">
+            <div class="slider-container">
+                <div id="sliderImages" class="slider">
+                    <!-- Images will be injected here -->
+                </div>
+                <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+                <button class="next" onclick="changeSlide(1)">&#10095;</button>
+            </div>
+            <div class="modal-info">
+                <h2 id="modalTitle"></h2>
+                <p id="modalPrice"></p>
+                <div class="dots-container" id="dotsContainer"></div>
+            </div>
+        </div>
+    </div>
+
+    
+    
+    <!-- Floating Store Button -->
+    <div class="floating-container">
+         <button class="floating-btn" id="storeBtn">
+            <i class="fas fa-store"></i>
+        </button>
+        <div class="floating-menu">
+            <a href="https://s.shopee.co.id/7AZqMVSeu1" target="_blank" class="floating-item shopee"><i class="fas fa-shopping-bag"></i></a>
+            <a href="https://www.instagram.com/ownjoele?igsh=MTIyamppYzI4cHJ6dA==" target="_blank" class="floating-item instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@own.joele?_r=1&_t=ZS-95mENmBxXOe" target="_blank" class="floating-item tiktok"><i class="fab fa-tiktok"></i></a>
+        </div>
+       
+    </div>
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
