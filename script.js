@@ -159,7 +159,7 @@ const jewelryData = [
         category: "bracelet/bangle",
         price: "Rp 89.000,00",
         images: [
-            "OWNJOELE Images/Twin Ring Bracelet/thumbnail.webp",        
+            "OWNJOELE Images/Twin Ring Bracelet/Thumbnail.webp",        
             "OWNJOELE Images/Twin Ring Bracelet/OnCoaster.webp",        
             "OWNJOELE Images/Twin Ring Bracelet/GoldModel1.webp",       
             "OWNJOELE Images/Twin Ring Bracelet/SilverModel1.webp"      
